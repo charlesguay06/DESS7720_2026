@@ -6,7 +6,7 @@ let buttonX = 300;
 let buttonY = 300;
 
 let buttonW = 120;
-let buttonH = 50;
+let buttonH = 40;
 
 let hoverDistance = 100;
 let buttonSpeed = 8;
@@ -25,11 +25,25 @@ function setup() {
 
   button.mousePressed(buttonClicked);
 
+  button.style("background-color", "#c0c0c0");
+  button.style("color", "#000000");
+  button.style("font-family", "Arial, sans-serif");
+  button.style("font-size", "14px");
+  button.style("font-weight", "bold");
 
+  // 3D embossed effect
+  button.style("border-top", "2px solid #ffffff");
+  button.style("border-left", "2px solid #ffffff");
+  button.style("border-right", "2px solid #404040");
+  button.style("border-bottom", "2px solid #404040");
+
+  button.style("border-radius", "0px");
+  button.style("box-shadow", "1px 1px 0px #000000");
+  button.style("cursor", "pointer");
 }
 
 function draw() {
-  background(0);
+  background(0, 128, 128);
 
   // Distance entre curseur et bouton
   let d = dist(mouseX, mouseY, buttonX, buttonY);
