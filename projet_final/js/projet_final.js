@@ -19,8 +19,8 @@ function setup() {
 
   button.size(buttonW, buttonH);
   button.position(
-    (windowWidth - 600) / 2 + buttonX - buttonW / 2,
-    (windowHeight - 600) / 2 + buttonY - buttonH / 2
+    width / 2 + buttonX - buttonW / 2,
+    height / 2 + buttonY - buttonH / 2
   );
 
   button.mousePressed(buttonClicked);
@@ -39,7 +39,19 @@ function draw() {
 
     buttonX += cos(angle) * buttonSpeed;
     buttonY += sin(angle) * buttonSpeed;
+    
   }
+
+  if (d < 101) 
+    
+    {
+    button.html("haha");
+
+  }
+ else {
+    button.html("CLIQUE-MOI");
+  }
+
 
   // Garder le bouton dans le canvas
   buttonX = constrain(buttonX, buttonW / 2, width - buttonW / 2);
