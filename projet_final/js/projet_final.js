@@ -42,7 +42,7 @@ function draw() {
     
   }
 
-  if (d < 101) 
+  if (d < 110) 
     
     {
     button.html("haha");
