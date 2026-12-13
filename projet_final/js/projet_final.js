@@ -7,6 +7,7 @@ let buttonY = 300;
 
 let buttonW = 120;
 let buttonH = 40;
+let state = "debut";
 
 let hoverDistance = 100;
 let buttonSpeed = 8;
@@ -15,7 +16,7 @@ function setup() {
   createCanvas(600, 600);
 
   // Créer le bouton
-  button = createButton("CLIQUE-MOI");
+  button = createButton("...");
 
   button.size(buttonW, buttonH);
   button.position(
@@ -42,8 +43,29 @@ function setup() {
   button.style("cursor", "pointer");
 }
 
+
 function draw() {
   background(0, 128, 128);
+
+  if (state === "debut") {
+    debut();
+  } 
+  
+  else if (state === "milieu") {
+    milieu();
+  } 
+  
+  else if (state === "fin") {
+    fin();
+  }
+
+    else if (state === "transition") {
+    fin();
+  }
+}
+
+
+function debut() {
 
   // Distance entre curseur et bouton
   let d = dist(mouseX, mouseY, buttonX, buttonY);
@@ -60,12 +82,12 @@ function draw() {
     
     {
     button.html("haha");
+    
 
   }
  else {
-    button.html("CLIQUE-MOI");
+    button.html("...");
   }
-
 
   // Garder le bouton dans le canvas
   buttonX = constrain(buttonX, buttonW / 2, width - buttonW / 2);
@@ -76,9 +98,31 @@ function draw() {
     (windowWidth - 600) / 2 + buttonX - buttonW / 2,
     (windowHeight - 600) / 2 + buttonY - buttonH / 2
   );
+
 }
 
+
+ function milieu() {
+    background(0, 255, 128);
+
+
+
+
+}
+
+
+function fin() {
+
+}
+
+
 function buttonClicked() {
+state = "transition";
+
+  setTimeout(() => {
+        button.hide();
+  state = "transition";
+  }, 2000);
   console.log("Bouton cliqué!");
   button.html("BRAVO!");
 }
