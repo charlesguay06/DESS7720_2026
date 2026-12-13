@@ -12,6 +12,8 @@ let state = "debut";
 let hoverDistance = 100;
 let buttonSpeed = 8;
 
+let boutons = [];
+
 function setup() {
   createCanvas(600, 600);
 
@@ -41,6 +43,18 @@ function setup() {
   button.style("border-radius", "0px");
   button.style("box-shadow", "1px 1px 0px #000000");
   button.style("cursor", "pointer");
+
+for (let i = 0; i < 10; i++) {
+
+  boutons.push({
+    x: random(50, 550),
+    y: random(50, 550),
+    vitesseX: random(-3, 3),
+    vitesseY: random(-3, 3)
+  });
+
+}
+
 }
 
 
@@ -103,15 +117,25 @@ function debut() {
 
 
  function milieu() {
-    background(0, 255, 128);
 
+    for (let i = 0; i < boutons.length; i++) {
 
+    ellipse(boutons[i].x, boutons[i].y, 30, 30);
+
+    
+
+}
+  
 
 
 }
+  
+
 
 
 function fin() {
+
+
 
 }
 
@@ -121,7 +145,7 @@ state = "transition";
 
   setTimeout(() => {
         button.hide();
-  state = "transition";
+  state = "milieu";
   }, 2000);
   console.log("Bouton cliqué!");
   button.html("BRAVO!");
