@@ -46,6 +46,7 @@ _Notes pour la suite
     -Changer le ouch?
     -vitesse qui augmente avec le nb de clics
     -pousser esthétique windows 95 dans choix de mots
+    -ajouter mouvement de rire aux boutons (giggles)
 
 _Troisième niveau
     -
