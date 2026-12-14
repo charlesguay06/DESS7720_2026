@@ -47,6 +47,8 @@ _Notes pour la suite
     -vitesse qui augmente avec le nb de clics
     -pousser esthétique windows 95 dans choix de mots
     -ajouter mouvement de rire aux boutons (giggles)
+    -nouvelle fenêtre qui ouvre <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/9bcfbb52-49f1-4310-91dc-d6289aaa0047" />
+
 
 _Troisième niveau
     -
