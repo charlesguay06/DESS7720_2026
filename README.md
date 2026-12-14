@@ -39,7 +39,7 @@ _Deuxième niveau
 # 14-12-2026
 
 _Notes pour la suite
-    -Pousser plus le concept d'acheter (bouton=acheter)
+    -Pousser plus le concept d'acheter (bouton=acheter) tire de chaque niveau: voulez-vous vrm acheter -> etes-vous surs -> vraiment -> etc...
     -Tous les boutons rient
     -Ajouter le son de rires qui pourraient amplifier avec le nombre de clics.
     -Boutons qui doublent, canva qui grossit?
