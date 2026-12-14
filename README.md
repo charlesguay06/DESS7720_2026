@@ -38,6 +38,17 @@ _Deuxième niveau
 
 # 14-12-2026
 
+_Notes pour la suite
+    -Pousser plus le concept d'acheter (bouton=acheter)
+    -Tous les boutons rient
+    -Ajouter le son de rires qui pourraient amplifier avec le nombre de clics.
+    -Boutons qui doublent, canva qui grossit?
+    -Changer le ouch?
+    -vitesse qui augmente avec le nb de clics
+    -pousser esthétique windows 95 dans choix de mots
+
 _Troisième niveau
     -
 
+_Quatrième niveau
+    -slide pour confirmer (snake)
