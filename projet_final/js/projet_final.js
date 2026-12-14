@@ -212,7 +212,7 @@ function buttonClicked() {
 
   state = "transition";
 
-  button.html("BRAVO!");
+  button.html("ouch");
 
   setTimeout(() => {
 
