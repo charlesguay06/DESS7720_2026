@@ -7,7 +7,7 @@ html, body {
   width: 600px;
   height: 600px;
 
-  background-color: #008080;
+
 
   display: flex;
   justify-content: center;
@@ -19,5 +19,9 @@ html, body {
 /* Canvas p5.js */
 
 canvas {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
   display: block;
 }
