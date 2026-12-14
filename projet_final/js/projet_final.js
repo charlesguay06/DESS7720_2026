@@ -237,11 +237,11 @@ function mauvaisBouton(b) {
   // Afficher haha
   b.element.html("haha");
 
-  // Faire disparaître après 0,5 seconde
+  // Faire disparaître après 2 secondes
   setTimeout(() => {
 
-    b.element.hide();
+    b.element.html("...");
 
-  }, 500);
+  }, 2000);
 
 }
